@@ -1,11 +1,1 @@
-[Unit]
-Description=ZelixOS SBE Touch Driver Service (%I)
-After=systemd-modules-load.service
-StartLimitIntervalSec=60
-StartLimitBurst=5
-
-[Service]
-Type=simple
-ExecStart=/usr/bin/touchdrv_launcher %i
-Restart=on-failure
-RestartSec=2
+../../../zelix-touchdrv@.service
